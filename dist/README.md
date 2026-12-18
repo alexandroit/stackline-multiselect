@@ -10,9 +10,17 @@
 
 **[Documentation](https://alexandro.net/docs/multiselect/)** | **[npm](https://www.npmjs.com/package/@stackline/multiselect)** | **[Issues](https://github.com/alexandroit/stackline-multiselect/issues)** | **[Repository](https://github.com/alexandroit/stackline-multiselect)**
 
-**Current package version:** `1.1.7`
+**Current package version:** `1.1.8`
 
 ---
+
+## What's new in 1.1.8
+
+Security maintenance release. The published runtime code and public API are unchanged.
+
+- Development and build dependencies moved to fixed releases: `vite` 8.4.4 (CVE-2026-140097).
+- CI and release builds run on the Node.js 24.24.0 security release (Node.js 22 and 26 lanes moved to 22.24.0 and 26.15.1 where tested).
+- `npm audit` of the development install reports 0 vulnerabilities (previously 2).
 
 ## Why this package?
 
@@ -22,7 +30,7 @@
 
 | Item | Value |
 | :--- | :--- |
-| Package | `@stackline/multiselect@1.1.7` |
+| Package | `@stackline/multiselect@1.1.8` |
 | API target | `See the package-specific API reference` |
 | Supported Node.js | `See supported framework requirements` |
 | License | `MIT` |
@@ -112,7 +120,7 @@ The `1.1.x` line ports the React `19.1.3` combobox-contract work to vanilla Java
 ## Installation
 
 ```bash
-npm install @stackline/multiselect@1.1.7 --save-exact
+npm install @stackline/multiselect@1.1.8 --save-exact
 ```
 
 Use this package when your project needs direct browser usage without Angular, React, Vue, or a bundler.

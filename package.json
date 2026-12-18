@@ -1,6 +1,6 @@
 {
   "name": "@stackline/multiselect",
-  "version": "1.1.7",
+  "version": "1.1.8",
   "description": "Framework-agnostic vanilla JavaScript multiselect dropdown with headless state APIs, skins, object data, body overlays, and accessibility-focused keyboard/ARIA tested behavior.",
   "type": "commonjs",
   "main": "src/stackline-multiselect.js",
@@ -56,7 +56,7 @@
     "dist/stackline-multiselect.css",
     "dist/direct-example.html",
     "dist/README.md",
-    "dist/stackline-multiselect-1.1.7.zip",
+    "dist/stackline-multiselect-1.1.8.zip",
     "src/stackline-multiselect.js",
     "src/stackline-multiselect.css",
     "types",
@@ -70,6 +70,6 @@
     "happy-dom": "21.0.4",
     "typescript": "7.0.2",
     "typescript39": "npm:typescript@3.9.10",
-    "vite": "8.3.5"
+    "vite": "8.4.4"
   }
 }
