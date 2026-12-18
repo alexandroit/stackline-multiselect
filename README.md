@@ -56,7 +56,7 @@ npm install @stackline/multiselect
   <img src="https://alexandro.net/images/public/2026/06/dropdownlist.gif" alt="@stackline/multiselect live dropdown preview" width="420">
 </p>
 
-**Latest vanilla release:** `1.1.7`
+**Latest vanilla release:** `1.1.8`
 
 ---
 
